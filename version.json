@@ -1,19 +1,15 @@
 {
   "product": "Voxela",
-  "version": "1.3.5",
-  "date": "2026/12/19",
+  "version": "1.3.6",
+  "date": "2026/12/20",
   "changes": {
     "ja": [
-      "画面の言語を日本語と英語で切り替えられるように（設定 → テーマの行の右端）",
-      "使い方、逆引き、トラブルシューティングの英語版を追加",
-      "定型文を呼ぶボイスコマンドの初期値に、英語の「go text」を追加",
-      "LICENSES.md に、連携する外部の読み上げアプリの利用規約を追加"
+      "アップデートの案内に、itch.io を開くボタンを追加",
+      "アップデートの案内の変更内容を、画面の言語（日本語・英語）で表示するように"
     ],
     "en": [
-      "The interface can now switch between Japanese and English (Settings → right end of the Theme row)",
-      "Added English versions of How to use, By goal and Troubleshooting",
-      "Added English “go text” to the default voice commands for saved texts",
-      "Added the terms of use of the external text-to-speech apps Voxela works with to LICENSES.md"
+      "Added a button to open itch.io to the update notice",
+      "The update notice now shows what changed in the interface language (Japanese or English)"
     ]
   },
   "stores": [
