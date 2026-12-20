@@ -1,15 +1,13 @@
 {
   "product": "Voxela",
-  "version": "1.3.6",
-  "date": "2026/12/20",
+  "version": "1.4.0",
+  "date": "2026/12/21",
   "changes": {
     "ja": [
-      "アップデートの案内に、itch.io を開くボタンを追加",
-      "アップデートの案内の変更内容を、画面の言語（日本語・英語）で表示するように"
+      "ショートカットキーでチャットの投稿（Ctrl+Shift+Enter）、取り消し（Ctrl+Shift+Z）、全取り消し（Ctrl+Shift+X）ができるように"
     ],
     "en": [
-      "Added a button to open itch.io to the update notice",
-      "The update notice now shows what changed in the interface language (Japanese or English)"
+      "Post to chat (Ctrl+Shift+Enter), undo (Ctrl+Shift+Z) and undo all (Ctrl+Shift+X) with hotkeys"
     ]
   },
   "stores": [
