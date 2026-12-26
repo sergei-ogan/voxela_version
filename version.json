@@ -1,13 +1,21 @@
 {
   "product": "Voxela",
-  "version": "1.4.0",
-  "date": "2026/12/21",
+  "version": "1.4.4",
+  "date": "2026/12/27",
   "changes": {
     "ja": [
-      "ショートカットキーでチャットの投稿（Ctrl+Shift+Enter）、取り消し（Ctrl+Shift+Z）、全取り消し（Ctrl+Shift+X）ができるように"
+      "配信情報、音声コマンド、辞書の登録一覧を、ドラッグや見出しで並べ替えて、その順番を保存できるように",
+      "「設定する配信情報」で選んだ項目が空欄になる不具合を修正",
+      "起動後に「Twitch との接続を確認しています…」のまま止まる不具合を修正",
+      "Twitch に接続済みでも「接続し直してください」と表示されることがある不具合を修正",
+      "Voxela をもう一度起動すると、開いているウィンドウを手前に出すように"
     ],
     "en": [
-      "Post to chat (Ctrl+Shift+Enter), undo (Ctrl+Shift+Z) and undo all (Ctrl+Shift+X) with hotkeys"
+      "Reorder the stream info, voice command and dictionary lists by dragging or by column heading, and keep that order",
+      "Fixed the stream info menu going blank after picking an entry",
+      "Fixed the Twitch connection check never finishing after launch",
+      "Fixed Voxela sometimes asking to reconnect to Twitch when it was already connected",
+      "Opening Voxela again now brings the open window to the front"
     ]
   },
   "stores": [
